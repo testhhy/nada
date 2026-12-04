@@ -1,0 +1,249 @@
+:root {
+  --bg: #15171c;
+  --panel: #1e2128;
+  --panel-2: #262a33;
+  --line: #333844;
+  --text: #e8e9ec;
+  --muted: #8d93a0;
+  --amber: #f2a93b;
+  --amber-dark: #d68f20;
+}
+
+body {
+  font-family: "Tajawal", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* العمود الجانبي */
+.side {
+  background: var(--panel);
+  border-left: 1px solid var(--line);
+  padding: 0;
+}
+
+.side-inner {
+  padding: 28px 26px;
+  position: sticky;
+  top: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  background: var(--amber);
+  color: #1a1a1a;
+  font-weight: 800;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.brand h1 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.brand small {
+  color: var(--muted);
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.field label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+
+.side .form-control {
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+
+.side .form-control::placeholder {
+  color: #5f6573;
+}
+
+.side .form-control:focus {
+  border-color: var(--amber);
+  box-shadow: none;
+}
+
+.btn-amber {
+  background: var(--amber);
+  color: #1a1a1a;
+  font-weight: 700;
+  padding: 10px;
+}
+
+.btn-amber:hover {
+  background: var(--amber-dark);
+  color: #1a1a1a;
+}
+
+.btn-outline-amber {
+  border: 1px solid var(--amber);
+  color: var(--amber);
+  font-weight: 700;
+  padding: 10px;
+}
+
+.btn-outline-amber:hover {
+  background: var(--amber);
+  color: #1a1a1a;
+}
+
+.error-box {
+  color: #ff7b72;
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+
+.error-box:not(:empty) {
+  background: rgba(255, 123, 114, 0.1);
+  border: 1px solid rgba(255, 123, 114, 0.4);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+/* المحتوى */
+.content {
+  padding: 32px 36px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+}
+
+.section-title h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.section-title span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.empty-text {
+  color: var(--muted);
+}
+
+/* كارت الطالب */
+.s-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 18px;
+  height: 100%;
+}
+
+.s-card h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.bar-track {
+  background: var(--panel-2);
+  height: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 8px;
+}
+
+.bar-ok { background: #4fb477; }
+.bar-weak { background: var(--amber); }
+.bar-fail { background: #e5534b; }
+
+.s-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.s-meta b {
+  color: var(--text);
+}
+
+/* التقرير */
+.report {
+  background: var(--panel);
+  border: 1px dashed var(--amber);
+  border-radius: 12px;
+  padding: 22px 24px;
+}
+
+.report-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.big-number {
+  background: var(--panel-2);
+  border-radius: 10px;
+  padding: 12px 20px;
+  min-width: 150px;
+}
+
+.big-number small {
+  display: block;
+  color: var(--muted);
+}
+
+.big-number b {
+  font-size: 1.7rem;
+  color: var(--amber);
+}
+
+.name-chip {
+  display: inline-block;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 4px 14px;
+  margin: 0 0 6px 6px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 991px) {
+  .side {
+    border-left: none;
+    border-bottom: 1px solid var(--line);
+  }
+  .side-inner {
+    position: static;
+  }
+  .content {
+    padding: 24px 16px;
+  }
+}
